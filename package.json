@@ -3,9 +3,10 @@
   "version": "1.0.0",
   "scripts": {
     "start": "remotion studio",
-    "build": "remotion render"
+    "build": "remotion render src/index.ts StopScrolling out/StopScrolling.mp4"
   },
   "dependencies": {
+    "@remotion/cli": "^4.0.473",
     "@remotion/renderer": "^4.0.473",
     "@remotion/sfx": "^4.0.473",
     "react": "^19.2.7",
